@@ -25,7 +25,7 @@
 <h1 align="center">Social Links</h1>
 <p><b>Github<b>: https://github.com/okannako
 <p><b>Youtube<b>: https://www.youtube.com/c/CryptoChainNakoTurk
-<p><b>Twitter<b>: https://twitter.com/NakoTurk
+<p><b>Twitter<b>: https://x.com/TurkNako
 <p><b>Telegram<b>: https://t.me/nakoturkduyuru
 <p><b>Discord<b>: nakoturk
 <p><b>Other Links<b>: https://linktr.ee/nakoturk
