@@ -18,7 +18,7 @@
 
 ## 🏗️ About Me
 
-I am an experienced blockchain infrastructure operator running validators and nodes across multiple networks since **October 2020**. I provision my infrastructure through **Hetzner**, **Worldstream**, and **Contabo**, utilizing high-end dedicated servers and VPS instances tailored to each project's requirements. All nodes run on enterprise-grade hardware to ensure maximum uptime and performance.
+I am an experienced blockchain infrastructure operator running validators and nodes across multiple networks since **October 2020**. I provision my infrastructure through **Hetzner**, **Worldstream**, **Hostkey**, and **Contabo**, utilizing high-end dedicated servers and VPS instances tailored to each project's requirements. All nodes run on enterprise-grade hardware to ensure maximum uptime and performance.
 
 ---
 
@@ -59,7 +59,7 @@ I am an experienced blockchain infrastructure operator running validators and no
 
 <div align="center">
 
-### Participated in **250+** testnet programs
+### Participated in **500+** testnet programs
 
 </div>
 
